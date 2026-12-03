@@ -330,6 +330,9 @@ input[type="range"] {
 }
 
 .preview-layout {
+  /* Always the stretchy third row: the progress bar above only exists while a
+     job runs, and without it the preview fell into its auto-height row. */
+  grid-row: 3;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
   min-width: 0;
